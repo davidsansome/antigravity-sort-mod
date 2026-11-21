@@ -1,0 +1,10 @@
+# Runtime state
+injector.log
+injector.pid
+
+# Generated build artifacts
+build/
+Antigravity Sorted.app/
+
+# macOS
+.DS_Store
