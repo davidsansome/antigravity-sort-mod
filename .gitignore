@@ -5,6 +5,7 @@ injector.pid
 # Generated build artifacts
 build/
 Antigravity Sorted.app/
+Antigravity Sorted.exe
 
 # macOS
 .DS_Store
